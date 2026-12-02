@@ -745,7 +745,7 @@ print(d)
 >> {'name': None, 'age': None, 'job': None}
 ```
 
-#### #4.4.3 `copy()`: 얕은 복
+#### #4.4.3 `copy()`: 얕은 복사
 ```python
 d_copy = d.copy()
 print(d_copy)
